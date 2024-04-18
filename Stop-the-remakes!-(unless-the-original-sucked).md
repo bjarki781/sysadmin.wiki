@@ -3,6 +3,11 @@ utilities that nominally belong to the suite of small pipe programs but
 are in fact *much* more involved. And a lot of colors (and even emojis.)
 It feels like some marketing department got their hands on the UNIX philosophy.
 Which I would maybe understand if anybody were making money...
+
+Everything has to be functional. Ruby but functional (Elixir), C++ but functional (Rust).
+Just no! It's just like the OO story! Open your eyes sheeple.
+
+
 Also Rust. Rust sucks, like if you want a good type checked language, Just Learn Haskell.
 It's much better. It supports *real* functional programming. The syntax is terse 
 yet readable. You won't do any better with type safe C++ because C++ sucked from the start.
