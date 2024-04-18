@@ -12,7 +12,7 @@ Take rg, fd, substrate (polkadot) and nix. They all share this weird
 obsession with aesthetics. Searching with rg for a typo looks like fighting the wizard
 of Yendor. Why? 
 
-grep was a **great** idea, executed perfectly 50 years ago. Don't mess with it, please.
+`grep` (and `-R`) was a **great** idea, executed perfectly 50 years ago. Don't mess with it, please.
 We don't need 'finite automata' or 'linear time searching'. It's Just Echoing Lines
 That Contain A Pattern. Keep it simple, sucker.
 If you need something to respect your .gitignore, use `git grep` ... I thought that would
