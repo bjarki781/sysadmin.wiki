@@ -1,1 +1,1 @@
-I opine, therefore I am.
+Opinions are my own
