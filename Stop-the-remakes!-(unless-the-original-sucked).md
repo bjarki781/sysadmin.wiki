@@ -15,6 +15,8 @@ of Yendor. Why?
 grep was a **great** idea, executed perfectly 50 years ago. Don't mess with it, please.
 We don't need 'finite automata' or 'linear time searching'. It's Just Echoing Lines
 That Contain A Pattern. Keep it simple, sucker.
+If you need something to respect your .gitignore, use `git grep` ... I thought that would
+be an obvious one.
 
 Actually I like fd. And the original did in fact suck. 
 I was cleaning my system of nix the other day (don't ask)
