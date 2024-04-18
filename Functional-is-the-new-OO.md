@@ -36,6 +36,6 @@ If a new tool looks to be 3 of these things
 * cli but with colors
 * without manpages (only --help)
 * installed through snap
-* 
-THEN RUN.
+* extremely easy to get running but then maintaining is hard
+RUN.
 
