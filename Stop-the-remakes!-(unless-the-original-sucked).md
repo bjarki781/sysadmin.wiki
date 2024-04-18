@@ -30,3 +30,12 @@ fd nix
 find . -name '*nix*'
 ```
 obviously there is a _lot_ of power in the syntax but honestly, not worth it.
+
+If a new tool looks to be 3 of these things
+* 'functional'
+* cli but with colors
+* without manpages (only --help)
+* installed through snap
+* 
+THEN RUN.
+
