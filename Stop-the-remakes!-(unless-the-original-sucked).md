@@ -18,6 +18,8 @@ That Contain A Pattern. Keep it simple, sucker.
 
 Actually I like fd. And the original did in fact suck. 
 I was cleaning my system of nix the other day (don't ask)
+```
 fd nix
 find . -name '*nix*'
+```
 obviously there is a _lot_ of power in the syntax but honestly, not worth it.
