@@ -1,7 +1,7 @@
 I'm not a big fan of rust, yet
 
-* Too much hype, it's just another programming language!
-* Cargo seems to suck, but language package managers often do (cabal anybody?)
+* a lot of hype
+* cargo seems to suck, but language package managers often do, cabal fx
   when working on a large rust project i was told only to use cargo build and then
 run the binary directly. using cargo run introduced subtle errors that they couldn't figure out ??
 * yeah the type system is very cool but trying to force it into your design is not necessarily the
