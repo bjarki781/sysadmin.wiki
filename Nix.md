@@ -7,6 +7,7 @@ additional clutter
 * refuses to make a profile for my user for some reason, and i'm not willing in figuring
 that out myself
 * weird humor (?) from more senior members of the community (https://discourse.nixos.org/t/error-experimental-nix-feature-nix-command-is-disabled/18089) ![snide](https://github.com/bjarki781/sysadmin/assets/65368693/8554e17b-47f5-4e5d-aa25-8853a3e8458d)
+* this thread /looks like/ an exercise in bootlicking and is hilarious: https://discourse.nixos.org/t/nixos-foundation-board-giving-power-to-the-community/44552/18
 
 Haven't tried NixOS but might go for Guix
 
