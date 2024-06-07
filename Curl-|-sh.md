@@ -11,4 +11,4 @@ Wall of shame
 * nix
 * ghcup
 * rustup
-* 
+* certbot (granted, certbot is a bit different since package managers don't generally manage private keys)
